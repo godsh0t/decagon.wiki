@@ -6,3 +6,5 @@
 * 2D tilemap (e.g. advance wars)
 * Setting: Modern Fantasy
 * Trivial conflict
+* Main Weapon Types(?): Heavy Melee, Light Melee, Phys Range, Magic Range
+* Unit Types (?): Color based
